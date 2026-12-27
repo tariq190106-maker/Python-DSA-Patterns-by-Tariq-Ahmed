@@ -8,27 +8,28 @@
 ![Status](https://img.shields.io/badge/Status-Learning%20in%20Progress-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-A personal learning repository dedicated to understanding **Data Structures and Algorithms (DSA) using Python**.
+A personal learning repository focused on **Data Structures and Algorithms (DSA) using Python**.
 
-This repository documents my journey from the fundamentals of problem-solving to more advanced algorithmic concepts, organised around 15 commonly used DSA patterns.
+This repository is intended to document my learning journey, starting with the fundamentals of problem-solving and gradually progressing towards more advanced algorithmic concepts.
 
-The focus is not just on solving problems, but on understanding the logic, exploring different approaches, and learning how to write efficient solutions.
+The topics are organised around **15 commonly used DSA patterns**, providing a structured approach to understanding concepts, practising problems, and exploring different problem-solving techniques.
+
+The emphasis is on understanding the logic behind each solution, learning multiple approaches, and developing an awareness of time and space complexity.
 
 ---
 
 ## 📌 About the Repository
 
-The repository is organised into 15 DSA patterns to provide a structured approach to learning and practising problem-solving.
+This repository will gradually include:
 
-Each pattern will gradually include:
-
-- Concept explanations and important observations.
-- Python implementations.
+- Concept explanations and key observations.
+- Python implementations of data structures and algorithms.
 - LeetCode problem references.
 - Problem-solving approaches and intuition.
+- Alternative solutions where applicable.
 - Time and space complexity analysis.
 
-All solutions and explanations will be added as I progress through the topics.
+All explanations, implementations, and solutions will be added progressively as I work through each topic.
 
 ## 📂 DSA Patterns
 
@@ -52,15 +53,15 @@ All solutions and explanations will be added as I progress through the topics.
 
 ## 🎯 Learning Approach
 
-The learning process will follow a gradual approach:
+The learning process will follow a gradual, concept-oriented approach:
 
-1. Understand the relevant Python fundamentals.
-2. Learn the underlying data structure or algorithm.
-3. Understand the problem-solving pattern.
-4. Practise problems starting with easier examples.
-5. Explore alternative approaches.
+1. Review the relevant Python fundamentals.
+2. Understand the underlying data structure or algorithm.
+3. Learn the problem-solving pattern and its applications.
+4. Practise problems, starting with simpler examples.
+5. Explore alternative approaches and optimisations.
 6. Analyse time and space complexity.
-7. Document the concepts and solutions.
+7. Document the concepts, observations, and solutions.
 
 ## 🛠️ Tools and Technologies
 
@@ -71,6 +72,12 @@ The learning process will follow a gradual approach:
 | Git | Version control |
 | GitHub | Code hosting and documentation |
 | VS Code / GitHub Codespaces | Development environment |
+
+## 🔄 LeetCode Integration
+
+I plan to explore [LeetHub v2](https://github.com/raphaelheinz/LeetHub-2.0) for syncing accepted LeetCode submissions with this GitHub repository.
+
+**Status:** Planned — integration and workflow setup are yet to be completed.
 
 ## 📚 Learning Resources
 
@@ -83,9 +90,9 @@ The learning process will follow a gradual approach:
 
 This repository is at the beginning of its learning journey.
 
-Topics, implementations, explanations, and problem references will be added as I work through each pattern.
+Topics, explanations, implementations, and problem references will be added progressively as I work through each pattern.
 
-The progress indicators above will be updated accordingly.
+The progress indicators will be updated to reflect the actual learning and practice completed.
 
 ## 👨‍💻 Author
 
