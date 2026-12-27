@@ -7,6 +7,7 @@
 ![DSA](https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-orange)
 ![Status](https://img.shields.io/badge/Status-Learning%20in%20Progress-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[LeetHub v2](https://github.com/raphaelheinz/LeetHub-2.0)
 
 A personal learning repository focused on **Data Structures and Algorithms (DSA) using Python**.
 
